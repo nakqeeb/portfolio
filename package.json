@@ -1,0 +1,13 @@
+{
+  "name": "khaled-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "deploy": "cf deploy ./dist"
+  },
+  "devDependencies": {
+    "cf": "1.4.0"
+  }
+}

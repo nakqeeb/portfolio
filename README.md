@@ -1,10 +1,12 @@
 # Khaled's portfolio — redesign
 
-A standalone, responsive portfolio in HTML, CSS and JavaScript. This branch is the reviewed redesign of the existing portfolio, with Arabic (RTL) and English (LTR), light/dark themes, the latest Arqamor symbol, and the original portrait.
+A standalone, responsive portfolio in HTML, CSS and JavaScript, with Arabic (RTL) and English (LTR), light/dark themes, Arqamor branding, and the original portrait.
+
+**Live site:** https://khaled.arqamor.com
 
 ## Run locally
 
-No dependencies or build step are required.
+No dependencies or build step are required to view the source locally.
 
 ```sh
 python3 -m http.server 8080
@@ -12,6 +14,14 @@ python3 -m http.server 8080
 
 Open http://localhost:8080 in a browser. Run the command from the repository root.
 
-Language and theme preferences are saved in the browser. The portfolio content is a review snapshot; Mizar and AmanCare are presented as developed locally, not released to production.
+## Cloudflare build
 
-The redesign is isolated on this branch. The original React portfolio and its deployed branch remain in the repository's existing branches. The GitHub repository itself is public, so this branch is not a private access boundary.
+```sh
+npm ci
+npm run build
+npm run deploy
+```
+
+The build step creates a static-only `dist/` directory. The deployment command targets the existing `khaled-portfolio` Worker and its custom domain. Authenticate to Cloudflare before running a deployment locally. Production builds should use only the `portfolio-redesign` branch; the original portfolio branches remain separate.
+
+The language and theme preferences are saved in the browser. Mizar and AmanCare are described as locally developed projects, not released to production.
