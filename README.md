@@ -1,29 +1,17 @@
-# Getting Started with Create React App
+# Khaled's portfolio — redesign
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A standalone, responsive portfolio in HTML, CSS and JavaScript. This branch is the reviewed redesign of the existing portfolio, with Arabic (RTL) and English (LTR), light/dark themes, the latest Arqamor symbol, and the original portrait.
 
-## About this project:
+## Run locally
 
-Interactive Portfolio Application with ReactJS. This project showcases my skills in modern web development and design by building a personal portfolio website.
+No dependencies or build step are required.
 
-## Key features:
+```sh
+python3 -m http.server 8080
+```
 
-- **ReactJS:** Utilized for building user interfaces with efficient component-based architecture.
-- **Redux Toolkit:** Leverages Redux Toolkit, a modern wrapper around Redux, for managing application state in a more efficient and streamlined manner.
-- **Pure CSS styling:** No external styling libraries are used, relying on Vanilla CSS for complete control over the visual style.
-- **Figma inspiration:** Design inspiration drawn from Figma, indicating strong design sensibilities and the ability to translate mockups into functional code.
+Open http://localhost:8080 in a browser. Run the command from the repository root.
 
-## This application demonstrates expertise in:
+Language and theme preferences are saved in the browser. The portfolio content is a review snapshot; Mizar and AmanCare are presented as developed locally, not released to production.
 
-- ReactJS development
-- Translating Figma designs into functional code
-- Building user interfaces with a focus on user experience
-
-## Take A look
-
-[Portfolio](https://nakqeeb.github.io/portfolio/)
-
-
-## Source of Inspiration
-
-This project is inspired by [Figma](https://www.figma.com/community/file/1262992249991763120).
+The redesign is isolated on this branch. The original React portfolio and its deployed branch remain in the repository's existing branches. The GitHub repository itself is public, so this branch is not a private access boundary.
